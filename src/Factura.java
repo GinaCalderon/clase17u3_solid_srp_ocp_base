@@ -9,7 +9,15 @@ public class Factura {
         this.montoBase = montoBase >= 0 ? montoBase : 0.0;
     }
 
-    public String getNumero() { return numero; }
-    public String getCliente() { return cliente; }
-    public double getMontoBase() { return montoBase; }
+    public String getNumero() {
+        return numero;
+    }
+
+    public String getCliente() {
+        return cliente;
+    }
+
+    public double getMontoBase() {
+        return montoBase;
+    }
 }
